@@ -1,3 +1,11 @@
+[English](./README.en.md)
+
+<!-- codex-github-rules:bilingual-summary -->
+> **中文简介**：Three.js TSL 节点系统深度分析
+>
+> **English summary**: An in-depth analysis of the Three.js TSL node system
+
+---
 # Three.js TSL 节点系统深度分析
 
 本仓库包含对 Three.js TSL (Three.js Shading Language) 节点系统的深入技术分析。
